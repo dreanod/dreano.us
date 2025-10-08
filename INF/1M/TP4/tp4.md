@@ -147,7 +147,7 @@ Montrer avec une itération
 
 #### Exercice 3
 
-![solution usine](Chap4_exo3.png)
+![solution usine](img/Chap4_exo3.png)
 
 solution :
 
@@ -233,7 +233,7 @@ paquebot()
 
 ### 4.11 Erreurs (Important, à faire devant les élèves)
 
-> [!DANGER]
+> [!CAUTION]
 > Il faut bien lire les erreurs pour bien comprendre d'où
 > vient le problème. Ça fera travailler aussi votre anglais.
 
@@ -308,9 +308,8 @@ Faire les étapes avec les élèves
 * Changer classe, nom et prénom.
 * Ouvrir automatiquement les fichier .py avec Thonny
 
-![ouvrir avec](ouvrir_avec.png)
+![ouvrir avec](img/ouvrir_avec.png)
 
 * Ouvrir le fichier
-* Effacer chap4 et 
 
 
