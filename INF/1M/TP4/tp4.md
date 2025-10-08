@@ -63,8 +63,6 @@ On replace le motif sous la boucle for
 >    
 > * on dit boucle car le programme revient sur lui-même.
 
-```
-
 Faire l'exercice 1: transformer en triangle
 
 ![solution exo 1](./img/Chap4_exo1.png)
