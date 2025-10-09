@@ -16,13 +16,25 @@ Plan de la scéance :
 Correction du TP 3
 ================================================================================
 
-* Donner un corrigé: Exemples minimaux
-* Commentaires
-* style
-* revenir sur la définition des fonctions
-  - Les mettre en haut
-* montrer commenter tester une fonction
-* Rappel des couleurs
+Donner un corrigé: 
+
+* Exemples minimaux
+* Bien nommé : 1 pt
+
+* Programme chambre
+    - minimum vital : respect des consignes
+    - définition des fonctions : OK, Rappel
+    - Commentaires (1/2 point pour ceux qui ont mis au moins leurs nom prenom sur les DEUX py)
+    - Capture d'écran OK
+    - Style: generalement OK pour les bloc, revoir pour les expressions
+    - Up/Down
+
+* Programme tetris
+    - Consigne assez claire
+    - Attention à envoyer les bons fichiers
+    - Mettre les fonctions en haut
+    - Tester les fonctions
+    - `setheader()`?
 
 TP 4
 ================================================================================
@@ -305,11 +317,12 @@ Devoirs à rendre
 Faire les étapes avec les élèves
 
 * Télécharger tp4_classe_nom_prenom.py
-* Changer classe, nom et prénom.
+* renommer classe, nom et prénom.
 * Ouvrir automatiquement les fichier .py avec Thonny
 
 ![ouvrir avec](img/ouvrir_avec.png)
 
 * Ouvrir le fichier
+* changer le commentaire nom etc
 
 
